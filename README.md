@@ -6,6 +6,15 @@ This repository contains a public-data study of how weak interactions in the fru
 
 The study asks whether long-range dipolar coupling, bond-dependent exchange, and interlayer exchange move the optimal terminal field enough to matter in a refrigerator. Quantum circuits are tested only after the classical engineering gate is passed.
 
+<!-- readme-navigation:start -->
+**On this page**
+
+- **Scope** · [Main findings](#main-findings) · [Repository map](#repository-map)
+- **Getting started** · [Quick verification](#quick-verification)
+- **Evidence and limitations** · [Data scope](#data-scope)
+- **License and citation** · [License and citation](#license-and-citation)
+<!-- readme-navigation:end -->
+
 ## Main findings
 
 - A nearest-neighbor dipolar truncation shifts the polarized critical field by about 0.0825 T, but the full Ewald sum nearly cancels that shift under the tin-foil convention. Local dipoles are therefore a poor bulk proxy.
